@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Like Button App</title>
+</head>
+<body>
+    <h2 id = "likes">0Likes</h2>
+    <button id ="likebtn">Like</button>
+    <script>
+        let likes = 0;
+        let likebtn = document.getElementById("likebtn");
+        let likesDisplay = document.getElementById("likes");
+        likebtn.addEventListener("click", function(){
+            likes++;
+            likesDisplay.innerText = likes + "likes";
+        });
+    </script>
+</body>
+</html>
